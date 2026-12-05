@@ -258,28 +258,29 @@ async def main():
         print(f"  {BIRU}[3]{PUTIH} Mode Live Mirroring (Auto-Copy Real-Time)")
         print(f"  {BIRU}[4]{PUTIH} Ganti API ID & API Hash")
         print(f"  {MERAH}[0]{PUTIH} Keluar\n")
-
-Gunakan kode dengan hati-hati.
+        
 pilihan = input(f"{KUNING}Pilih nomor menu > {RESET}").strip()
-if pilihan == '1':
-await mode_salin_riwayat(client, is_grup=False)
-elif pilihan == '2':
-await mode_salin_riwayat(client, is_grup=True)
-elif pilihan == '3':
-await mode_live_mirroring(client)
-elif pilihan == '4':
-config = simpan_konfigurasi()
-print(f"{KUNING}[!] Silakan jalankan ulang tools untuk memakai API baru.{RESET}")
-break
-elif pilihan == '0':
-print(f"{HIJAU}Terima kasih telah menggunakan TeleClonerPro!{RESET}")
-break
-else:
-print(f"{MERAH}[!] Pilihan tidak valid.{RESET}")
-await asyncio.sleep(1)
-if name == 'main':
-try:
-asyncio.run(main())
-except KeyboardInterrupt:
-print(f"\n{MERAH}[!] Program dihentikan oleh pengguna.{RESET}")
-sys.exit(0)
+
+        if pilihan == '1':
+            await mode_salin_riwayat(client, is_grup=False)
+        elif pilihan == '2':
+            await mode_salin_riwayat(client, is_grup=True)
+        elif pilihan == '3':
+            await mode_live_mirroring(client)
+        elif pilihan == '4':
+            config = simpan_konfigurasi()
+            print(f"{KUNING}[!] Silakan jalankan ulang tools untuk memakai API baru.{RESET}")
+            break
+        elif pilihan == '0':
+            print(f"{HIJAU}Terima kasih telah menggunakan TeleClonerPro!{RESET}")
+            break
+        else:
+            print(f"{MERAH}[!] Pilihan tidak valid.{RESET}")
+            await asyncio.sleep(1)
+
+if __name__ == '__main__':
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        print(f"\n{MERAH}[!] Program dihentikan oleh pengguna.{RESET}")
+        sys.exit(0)
