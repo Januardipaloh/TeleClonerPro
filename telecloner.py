@@ -20,8 +20,7 @@ def tampilkan_banner():
     {KUNING}>> Created by: KINGSMAN (Pro Edition)  {KUNING}").strip() == '2')
         tujuan, nama_tujuan = await pilih_tujuan(client, is_grup)
         mode_filter = input(f"{PUTIH}Filter:{RESET} [1] Semua [2] Teks/Foto [3] Video/File > {KUNING}").strip()
-        if mode_filter not in ['1', '2', '3']:
-            mode_filter = '1'
+        if mode_filter not in ['1', '2', '3']: mode_filter = '1'
         daftar_ganti = input_aturan_replacer()
 
         print(f"\n{HIJAU}[★] LIVE MIRRORING AKTIF! ({nama_tujuan}){RESET}")
@@ -52,21 +51,15 @@ async def main():
         print(f"  {BIRU}[4]{PUTIH} Ganti API ID & API Hash")
         print(f"  {MERAH}[0]{PUTIH} Keluar\n")
         pilihan = input(f"{KUNING}Pilih nomor menu > {RESET}").strip()
-        if pilihan == '1':
-            await mode_salin_riwayat(client, False)
-        elif pilihan == '2':
-            await mode_salin_riwayat(client, True)
-        elif pilihan == '3':
-            await mode_live_mirroring(client)
+        if pilihan == '1': await mode_salin_riwayat(client, False)
+        elif pilihan == '2': await mode_salin_riwayat(client, True)
+        elif pilihan == '3': await mode_live_mirroring(client)
         elif pilihan == '4':
             simpan_konfigurasi()
             print(f"{KUNING}[!] Jalankan ulang tools untuk memakai API baru.{RESET}")
             break
-        elif pilihan == '0':
-            break
+        elif pilihan == '0': break
 
 if __name__ == '__main__':
-    try:
-        asyncio.run(main())
-    except KeyboardInterrupt:
-        sys.exit(0)
+    try: asyncio.run(main())
+    except KeyboardInterrupt: sys.exit(0)
