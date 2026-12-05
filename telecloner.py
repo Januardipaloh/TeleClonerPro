@@ -261,22 +261,22 @@ async def main():
         
 pilihan = input(f"{KUNING}Pilih nomor menu > {RESET}").strip()
 
-        if pilihan == '1':
-            await mode_salin_riwayat(client, is_grup=False)
-        elif pilihan == '2':
-            await mode_salin_riwayat(client, is_grup=True)
-        elif pilihan == '3':
-            await mode_live_mirroring(client)
-        elif pilihan == '4':
-            config = simpan_konfigurasi()
-            print(f"{KUNING}[!] Silakan jalankan ulang tools untuk memakai API baru.{RESET}")
-            break
-        elif pilihan == '0':
-            print(f"{HIJAU}Terima kasih telah menggunakan TeleClonerPro!{RESET}")
-            break
-        else:
-            print(f"{MERAH}[!] Pilihan tidak valid.{RESET}")
-            await asyncio.sleep(1)
+if pilihan == '1':
+    await mode_salin_riwayat(client, is_grup=False)
+elif pilihan == '2':
+    await mode_salin_riwayat(client, is_grup=True)
+elif pilihan == '3':
+    await mode_live_mirroring(client)
+elif pilihan == '4':
+    config = simpan_konfigurasi()
+    print(f"{KUNING}[!] Silakan jalankan ulang tools untuk memakai API baru.{RESET}")
+    break
+elif pilihan == '0':
+    print(f"{HIJAU}Terima kasih telah menggunakan TeleClonerPro!{RESET}")
+    break
+else:
+    print(f"{MERAH}[!] Pilihan tidak valid.{RESET}")
+    await asyncio.sleep(1)
 
 if __name__ == '__main__':
     try:
