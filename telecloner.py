@@ -27,7 +27,7 @@ def tampilkan_banner():
    | | | _|| |__| _|| (__| |_| (_) | .` | _||   /
    |_| |___|____|___|\___|____\___/|_|\_|___|_|_\\
     {PUTIH}>> Auto Channel & Group Cloner Tool v1.0 <<
-    {KUNING}>> Created by: Anda Sendiri (Custom Build) <<{RESET}
+    {KUNING}>> Created by: KINGSMAN <<{RESET}
     """
     print(banner)
 
