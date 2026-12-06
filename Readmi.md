@@ -25,6 +25,8 @@ TeleClonerPro v2.0
 * Cara Instalasi Pertama Kali (Windows CMD / Termux)
 1.	Siapkan API ID dan API Hash yang didapat dari situs resmi my.telegram.org
 2.	Masukkan nomor telepon akun Telegram Anda (gunakan kode negara, contoh: +628123456789) beserta kode OTP yang dikirim ke aplikasi Telegram.
+
+
 Pastikan Python dan Git sudah terinstal di perangkat Anda, lalu jalankan perintah berikut secara berurutan:
 1.	cmd
 2.	git clone https://github.com/Januardipaloh/TeleClonerPro 
